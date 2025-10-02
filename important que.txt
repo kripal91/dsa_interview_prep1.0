@@ -1,0 +1,26 @@
+* difference between drop(full table, db) truncate(record of table) delete(remove row).
+
+* The primary key uniquely identifies each record, while foreign keys establish table relationships. Candidate keys meet uniqueness and minimality criteria, composite keys combine columns for a unique identifier, and super keys can uniquely identify records. These keys form the foundation of effective data management.
+
+* wildcard 
+    SELECT * FROM Customers
+    WHERE City LIKE '_ondon';
+
+* SELECT * FROM Customers
+  WHERE City LIKE 'L___on';  //3 char b/w L and on
+
+* SELECT * FROM Customers
+  WHERE City LIKE 'N%';    //start with N
+
+*  DDL: Deals with database structure (CREATE, ALTER, DROP).
+DML: Manipulates data (INSERT, UPDATE, DELETE).
+DCL: Controls access (GRANT, REVOKE).
+DQL: Queries data (SELECT).
+TCL: Manages transactions (COMMIT, ROLLBACK).
+
+* What is an alias?
+
+* What is a clause?
+A condition imposed on a SQL query to filter the data to obtain the desired result. Some examples are WHERE, LIMIT, HAVING, LIKE, AND, OR, ORDER BY, etc.
+
+* https://www.youtube.com/watch?v=pKFo8Mqp-cU&list=LL&index=11
